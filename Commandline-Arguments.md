@@ -615,3 +615,5 @@ Values should be provided as comma-separated hexadecimal numbers.
 Provided numbers are trimmed and accept an optional `0x` prefix.
 
 Example valid values: `0x1A`, `1A`, `FF`.
+
+For more information, see [Packet Logging in TazUO](./Packet-Logger.md)
