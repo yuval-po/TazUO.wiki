@@ -10,11 +10,15 @@ The following options can be provided to override values present in `settings.js
 
 ### `-settings`
 
-#### Number of arguments: _1_
-#### Expected format: `-settings "/absolute/path/to/settings.json"`
+**Number of arguments:** _1_
+
+**Expected format:**`-settings "/absolute/path/to/settings.json"`
+
 #### Default when omitted: `./settings.json`
-#### Example: `-settings "/home/tazuo/settings.json"`
-#### Function:
+**Example:** `-settings "/home/tazuo/settings.json"`
+
+**Function:**
+
 Instructs the client to load a specific configuration file.
 
 For more information, please see [this page](Using-different-setting-files-with-one-TUO-install)
@@ -23,29 +27,40 @@ For more information, please see [this page](Using-different-setting-files-with-
 
 #### `-username`
 
-#### Number of arguments: _1_
-#### Expected format: `-username your_username`
-#### Example: `-username SomeoneAwsome`
-#### Function:
+**Number of arguments:** _1_
+
+**Expected format:**`-username your_username`
+
+**Example:** `-username SomeoneAwsome`
+
+**Function:**
+
 Sets the username for the current session
 
 ---
 
 ### `-password`
 
-#### Number of arguments: _1_
-#### Expected format: `-password your_password`
-#### Function:
+**Number of arguments:** _1_
+
+**Expected format:**`-password your_password`
+
+**Function:**
+
 Sets the password for the current session
 
 ---
 
 ### `-password_enc`
 
-#### Number of arguments: _1_
-#### Expected format: `-password_enc "your_encrypted_password"`
-#### Example: `-password \"1-DEADBEEF\"`
-#### Function:
+**Number of arguments:** _1_
+
+**Expected format:**`-password_enc "your_encrypted_password"`
+
+**Example:** `-password \"1-DEADBEEF\"`
+
+**Function:**
+
 Sets the password for the current session.
 
 ***Note*** that the given password must already be encrypted.
@@ -54,30 +69,42 @@ Sets the password for the current session.
 
 ### `-ip`
 
-#### Number of arguments: _1_
-#### Expected format: `-ip "server_ip"`
-#### Example: `-ip "123.12.12.1"`
-#### Function:
+**Number of arguments:** _1_
+
+**Expected format:**`-ip "server_ip"`
+
+**Example:** `-ip "123.12.12.1"`
+
+**Function:**
+
 Sets the server IP for the current session
 
 ---
 
 ### `-port`
 
-#### Number of arguments: _1_
-#### Expected format: `-port 0-65535`
-#### Example: `-port 2593`
-#### Function:
+**Number of arguments:** _1_
+
+**Expected format:**`-port 0-65535`
+
+**Example:** `-port 2593`
+
+**Function:**
+
 Sets the server's, port (i.e., the destination port the client should connect to) for the current version.
 
 ---
 
 ### `-filesoverride` / `-uofilesoverride`
 
-#### Number of arguments: _1_
-#### Expected format: `-filesoverride "/absolute/path/to/override.xml"`
-#### Example: `-filesoverride "/home/tazuo/uofiles_override.xml"`
-#### Function:
+**Number of arguments:** _1_
+
+**Expected format:**`-filesoverride "/absolute/path/to/override.xml"`
+
+**Example:** `-filesoverride "/home/tazuo/uofiles_override.xml"`
+
+**Function:**
+
 Allows overriding _UO_ game files.
 
 The file given as an argument will be parsed in a key-value manner (similar to an `ini` file) with each row representing
@@ -96,31 +123,43 @@ skills.mul=//home/tazuo/skills/secret-skills.mul
 
 ### `-ultimaonlinedirectory` / `-uopath`
 
-#### Number of arguments: _1_
-#### Expected format: `-ultimaonlinedirectory "/absolute/path/to/ultima_online"`
-#### Example: `-uopath "/home/ultima/ultima"`
-#### Function:
+**Number of arguments:** _1_
+
+**Expected format:**`-ultimaonlinedirectory "/absolute/path/to/ultima_online"`
+
+**Example:** `-uopath "/home/ultima/ultima"`
+
+**Function:**
+
 Sets the path to the _Ultima Online_ installation directory
 
 ---
 
 ### `-profilespath`
 
-#### Number of arguments: _1_
-#### Expected format: `-profilespath "/absolute/path/to/profiles"`
+**Number of arguments:** _1_
+
+**Expected format:**`-profilespath "/absolute/path/to/profiles"`
+
 #### Default when omitted: `./Data/Profiles`
-#### Example: `-profilespath "/home/tazuo/profiles"`
-#### Function:
+**Example:** `-profilespath "/home/tazuo/profiles"`
+
+**Function:**
+
 Sets the path to the directory holding user profiles
 
 ---
 
 ### `-clientversion`
 
-#### Number of arguments: _1_
-#### Expected format: `-clientversion "7.0.18.1"`
-#### Example: `-clientversion "7.0.18.1"`
-#### Function:
+**Number of arguments:** _1_
+
+**Expected format:**`-clientversion "7.0.18.1"`
+
+**Example:** `-clientversion "7.0.18.1"`
+
+**Function:**
+
 Sets the client version.
 
 Sent to the server upon entering the world.
@@ -129,10 +168,14 @@ Sent to the server upon entering the world.
 
 ### `-lastcharactername` / `-lastcharname`
 
-#### Number of arguments: _1_
-#### Expected format: `-lastcharactername "MyLastChar"`
-#### Example: `-lastcharname "SirLancelot"`
-#### Function:
+**Number of arguments:** _1_
+
+**Expected format:**`-lastcharactername "MyLastChar"`
+
+**Example:** `-lastcharname "SirLancelot"`
+
+**Function:**
+
 Sets the last used character name.
 
 Depending on configuration, this option can be used to directly log in select a specific character.
@@ -141,10 +184,14 @@ Depending on configuration, this option can be used to directly log in select a 
 
 ### `-lastservernum`
 
-#### Number of arguments: _1_
-#### Expected format: `-lastservernum 1`
-#### Example: `-lastservernum 2`
-#### Function:
+**Number of arguments:** _1_
+
+**Expected format:**`-lastservernum 1`
+
+**Example:** `-lastservernum 2`
+
+**Function:**
+
 Sets the index for the last used server.
 
 This argument is used only as a fallback and only when a server cannot be matched by name.
@@ -155,10 +202,14 @@ For example, if your configuration specifies server _X_ but server has been rena
 
 ### `-last_server_name`
 
-#### Number of arguments: _1_
-#### Expected format: `-last_server_name "ServerName"`
-#### Example: `-last_server_name "NowhereInParticular"`
-#### Function:
+**Number of arguments:** _1_
+
+**Expected format:**`-last_server_name "ServerName"`
+
+**Example:** `-last_server_name "NowhereInParticular"`
+
+**Function:**
+
 Sets the last selected server name.
 
 Depending on configuration, this option can be used to directly log into a specific server
@@ -168,10 +219,14 @@ Depending on configuration, this option can be used to directly log into a speci
 
 ### `-fps`
 
-#### Number of arguments: _1_
-#### Expected format: `-fps 60`
-#### Example: `-fps 60`
-#### Function:
+**Number of arguments:** _1_
+
+**Expected format:**`-fps 60`
+
+**Example:** `-fps 60`
+
+**Function:**
+
 Sets the target framerate (Frames Per Second).
 
 The value is parsed as an integer and **clamped** between `12` and `1000`.
@@ -180,21 +235,29 @@ The value is parsed as an integer and **clamped** between `12` and `1000`.
 
 ### `-saveaccount`
 
-#### Number of arguments: _1_
-#### Expected format: `-saveaccount true|false`
+**Number of arguments:** _1_
+
+**Expected format:**`-saveaccount true|false`
+
 #### Default when omitted: `false`
-#### Example: `-saveaccount true`
-#### Function:
+**Example:** `-saveaccount true`
+
+**Function:**
+
 Controls whether account details are saved into the settings file
 
 ---
 
 ### `-autologin`
 
-#### Number of arguments: _1_
-#### Expected format: `-autologin true|false`
-#### Example: `-autologin true`
-#### Function:
+**Number of arguments:** _1_
+
+**Expected format:**`-autologin true|false`
+
+**Example:** `-autologin true`
+
+**Function:**
+
 
 Instructs the client to automatically continue with server and character selection after the login screen.
 
@@ -202,21 +265,29 @@ Instructs the client to automatically continue with server and character selecti
 
 ### `-reconnect`
 
-#### Number of arguments: _1_
-#### Expected format: `-reconnect true|false`
+**Number of arguments:** _1_
+
+**Expected format:**`-reconnect true|false`
+
 #### Default when omitted: `false`
-#### Example: `-reconnect true`
-#### Function:
+**Example:** `-reconnect true`
+
+**Function:**
+
 Controls automatic reconnection upon error
 
 ---
 
 ### `-reconnect_time`
 
-#### Number of arguments: _1_
-#### Expected format: `-reconnect_time 5000`
-#### Example: `-reconnect_time 2000`
-#### Function:
+**Number of arguments:** _1_
+
+**Expected format:**`-reconnect_time 5000`
+
+**Example:** `-reconnect_time 2000`
+
+**Function:**
+
 Sets the reconnect attempt interval, in milliseconds.
 
 Effective only when `reconnect` is enabled.
@@ -225,30 +296,42 @@ Effective only when `reconnect` is enabled.
 
 ### `-login_music` / `-music`
 
-#### Number of arguments: _1_
-#### Expected format: `-login_music true|false`
-#### Example: `-login_music true`
-#### Function:
+**Number of arguments:** _1_
+
+**Expected format:**`-login_music true|false`
+
+**Example:** `-login_music true`
+
+**Function:**
+
 Enables or disables login screen music
 
 ---
 
 ### `-login_music_volume` / `-music_volume`
 
-#### Number of arguments: _1_
-#### Expected format: `-login_music_volume 80`
-#### Example: `-login_music_volume 80`
-#### Function:
+**Number of arguments:** _1_
+
+**Expected format:**`-login_music_volume 80`
+
+**Example:** `-login_music_volume 80`
+
+**Function:**
+
 Sets the login screen music volume, specified as a value from 0 to 250, where 250 represents full volume.
 
 ---
 
 ### `-fixed_time_step`
 
-#### Number of arguments: _1_
-#### Expected format: `-fixed_time_step true|false`
-#### Example: `-fixed_time_step true`
-#### Function:
+**Number of arguments:** _1_
+
+**Expected format:**`-fixed_time_step true|false`
+
+**Example:** `-fixed_time_step true`
+
+**Function:**
+
 Controls whether the client's game loop will attempt to use a fixed time step by way of a heuristic algorithm.
 
 > [!WARNING]
@@ -258,10 +341,14 @@ Controls whether the client's game loop will attempt to use a fixed time step by
 
 ### `-plugins`
 
-#### Number of arguments: _1_
-#### Expected format: `-plugins "plugin1,plugin2"`
-#### Example: `-plugins "Razor/RazorEnhanced.exe",ClassicAssist/ClassicAssist.dll`
-#### Function:
+**Number of arguments:** _1_
+
+**Expected format:**`-plugins "plugin1,plugin2"`
+
+**Example:** `-plugins "Razor/RazorEnhanced.exe",ClassicAssist/ClassicAssist.dll`
+
+**Function:**
+
 Sets the list of plugins to load.
 
 Plugins should be provided as a comma separated list of file names (including extension) and
@@ -271,10 +358,14 @@ the files should be present inside the `Data/Plugins` folder
 
 ### `-use_verdata`
 
-#### Number of arguments: _1_
-#### Expected format: `-use_verdata true|false`
-#### Example: `-use_verdata true`
-#### Function:
+**Number of arguments:** _1_
+
+**Expected format:**`-use_verdata true|false`
+
+**Example:** `-use_verdata true`
+
+**Function:**
+
 Instructs client to read the `verdata.mul` and use it to patch the currently loaded game.
 
 This procedure may affect maps, tiles, gumps and so forth.
@@ -288,10 +379,14 @@ A valid `verdata.mul` file must be present in the _Ultima Online_ installation d
 
 ### `-maps_layouts`
 
-#### Number of arguments: _1_
-#### Expected format: `-maps_layouts "MapHeight,MapWidth;MapHeight,MapWidth"`
-#### Example: `-maps_layouts ""`
-#### Function:
+**Number of arguments:** _1_
+
+**Expected format:**`-maps_layouts "MapHeight,MapWidth;MapHeight,MapWidth"`
+
+**Example:** `-maps_layouts ""`
+
+**Function:**
+
 Allows overriding default map sizes.
 
 Overrides are provided as pairs of `Width` and `Height`, separated by a semicolon (`;`).
@@ -315,10 +410,14 @@ Standard maps are:
 
 ### `-encryption`
 
-#### Number of arguments: _1_
-#### Expected format: `-encryption 1`
-#### Example: `-encryption 1`
-#### Function:
+**Number of arguments:** _1_
+
+**Expected format:**`-encryption 1`
+
+**Example:** `-encryption 1`
+
+**Function:**
+
 Instructs the client to use a specfic encryption.
 
 Available options are:
@@ -338,10 +437,14 @@ Available options are:
 
 ### `-force_driver`
 
-#### Number of arguments: _1_
-#### Expected format: `-force_driver 0|1|2`
-#### Example: `-force_driver 1`
-#### Function:
+**Number of arguments:** _1_
+
+**Expected format:**`-force_driver 0|1|2`
+
+**Example:** `-force_driver 1`
+
+**Function:**
+
 Instructs the client to use a specific graphics driver.
 * `1` -> `OpenGL`
 * `2` -> `Vulkan`
@@ -352,10 +455,14 @@ Instructs the client to use a specific graphics driver.
 
 ### `-language`
 
-#### Number of arguments: _1_
-#### Expected format: `-language RUS|FRA|DEU|ESP|JPN|KOR|PTB|ITA|CHT|ENU`
-#### Example: `-language ITA`
-#### Function:
+**Number of arguments:** _1_
+
+**Expected format:**`-language RUS|FRA|DEU|ESP|JPN|KOR|PTB|ITA|CHT|ENU`
+
+**Example:** `-language ITA`
+
+**Function:**
+
 Sets the UI language.
 
 Accepted values (case-insensitive):
@@ -379,10 +486,14 @@ Accepted values (case-insensitive):
 
 ### `-highdpi`
 
-#### Number of arguments: _0_
-#### Expected format: `-highdpi`
-#### Example: `-highdpi`
-#### Function:
+**Number of arguments:** _0_
+
+**Expected format:**`-highdpi`
+
+**Example:** `-highdpi`
+
+**Function:**
+
 Instructs the client to treat the graphics output as a "High DPI" device.
 May improve window sizing and scaling for high resolution monitors.
 
@@ -392,20 +503,28 @@ This setting directly maps into the environment variable _[FNA_GRAPHICS_ENABLE_H
 
 ### `-skiploginscreen`
 
-#### Number of arguments: _0_
-#### Expected format: `-skiploginscreen`
-#### Example: `-skiploginscreen`
-#### Function:
+**Number of arguments:** _0_
+
+**Expected format:**`-skiploginscreen`
+
+**Example:** `-skiploginscreen`
+
+**Function:**
+
 Instructs the client to skip the login screen and connect using the provided credentials
 
 ---
 
 ### `-no_server_ping`
 
-#### Number of arguments: _0_
-#### Expected format: `-no_server_ping`
-#### Example: `-no_server_ping`
-#### Function:
+**Number of arguments:** _0_
+
+**Expected format:**`-no_server_ping`
+
+**Example:** `-no_server_ping`
+
+**Function:**
+
 
 Instruct the client to not ping the server during server selection in the login screen
 
@@ -413,10 +532,14 @@ Instruct the client to not ping the server during server selection in the login 
 
 ### `-zlib`
 
-#### Number of arguments: _0_
-#### Expected format: `-zlib`
-#### Example: `-zlib`
-#### Function:
+**Number of arguments:** _0_
+
+**Expected format:**`-zlib`
+
+**Example:** `-zlib`
+
+**Function:**
+
 Forces usage of the managed `Zlib` implementation.
 
 
@@ -433,10 +556,14 @@ Forces usage of the managed `Zlib` implementation.
 
 ### `-debug`
 
-#### Number of arguments: _0_
-#### Expected format: `-debug`
-#### Example: `-debug`
-#### Function:
+**Number of arguments:** _0_
+
+**Expected format:**`-debug`
+
+**Example:** `-debug`
+
+**Function:**
+
 Enables debug mode for the environment.
 
 Can be used to unobtrusivley diagnose certain client issue.
@@ -448,15 +575,18 @@ Can be used to unobtrusivley diagnose certain client issue.
 
 ### `-profiler`
 
-#### Number of arguments: _0_ **or** _1 (optional)_
-#### Expected format: `-profiler` or `-profiler true|false`
-#### Example: `-profiler`
-#### Function:
+**Number of arguments:** _0_ **or** _1 (optional)_
+
+**Expected format:**`-profiler` or `-profiler true|false`
+
+**Example:** `-profiler`
+
+**Function:**
+
 Enables the profiler.
 Can be used to unobtrusivley diagnose certain client issue.
 
-> [!NOTE]
-> Passing no valuem an empty value (`""`) or a '_truthy_' value will cause the profiler to be enabled
+Passing no value or an empty (`""`) one will result in the profiler being enabled.
 
 > [!WARNING]
 > The profiler increases the number of logs written and can impact performace
@@ -465,10 +595,14 @@ Can be used to unobtrusivley diagnose certain client issue.
 
 ### `-packetlog`
 
-#### Number of arguments: _0_ **or** _1 (optional)_
-#### Expected format: `-packetlog` or `-packetlog "0x1A,0x2B"`
-#### Example: `-packetlog "0x1,0xA,0xFF"`
-#### Function:
+**Number of arguments:** _0_ **or** _1 (optional)_
+
+**Expected format:**`-packetlog` or `-packetlog "0x1A,0x2B"`
+
+**Example:** `-packetlog "0x1,0xA,0xFF"`
+
+**Function:**
+
 Enables packet logging.
 
 When a value is provided only the specified packet types will be traced.
