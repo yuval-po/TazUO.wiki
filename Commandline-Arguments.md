@@ -58,7 +58,7 @@ Sets the password for the current session
 
 **Expected format:**`-password_enc "your_encrypted_password"`
 
-**Example:** `-password \"1-DEADBEEF\"`
+**Example:** `-password "1-DEADBEEF"`
 
 **Function:**
 
@@ -115,7 +115,7 @@ An example of such override file could be:
 
 ```ini
 Gumpart.mul=/home/tazuo/gumps/awsome-gumps.mul
-skills.mul=//home/tazuo/skills/secret-skills.mul
+skills.mul=/home/tazuo/skills/secret-skills.mul
 ```
 > [!CAUTION]
 > This is an advanced feature. Improper use can cause various issues including crashes
