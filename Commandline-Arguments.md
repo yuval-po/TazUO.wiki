@@ -14,7 +14,8 @@ The following options can be provided to override values present in `settings.js
 
 **Expected format:**`-settings "/absolute/path/to/settings.json"`
 
-#### Default when omitted: `./settings.json`
+**Default when omitted:** `./settings.json`
+
 **Example:** `-settings "/home/tazuo/settings.json"`
 
 **Function:**
@@ -141,7 +142,8 @@ Sets the path to the _Ultima Online_ installation directory
 
 **Expected format:**`-profilespath "/absolute/path/to/profiles"`
 
-#### Default when omitted: `./Data/Profiles`
+**Default when omitted:** `./Data/Profiles`
+
 **Example:** `-profilespath "/home/tazuo/profiles"`
 
 **Function:**
@@ -239,7 +241,8 @@ The value is parsed as an integer and **clamped** between `12` and `1000`.
 
 **Expected format:**`-saveaccount true|false`
 
-#### Default when omitted: `false`
+**Default when omitted:** `false`
+
 **Example:** `-saveaccount true`
 
 **Function:**
@@ -269,7 +272,8 @@ Instructs the client to automatically continue with server and character selecti
 
 **Expected format:**`-reconnect true|false`
 
-#### Default when omitted: `false`
+**Default when omitted:** `false`
+
 **Example:** `-reconnect true`
 
 **Function:**
