@@ -546,6 +546,8 @@ Instruct the client to not ping the server during server selection in the login 
 
 Forces usage of the managed `Zlib` implementation.
 
+See [this page](./Managed-Zlib.md) for more information.
+
 
 
 > [!IMPORTANT]
