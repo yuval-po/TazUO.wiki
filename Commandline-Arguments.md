@@ -26,7 +26,7 @@ For more information, please see [this page](Using-different-setting-files-with-
 
 ---
 
-#### `-username`
+### `-username`
 
 **Number of arguments:** _1_
 
